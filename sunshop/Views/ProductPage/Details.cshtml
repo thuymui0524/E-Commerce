@@ -1,0 +1,95 @@
+﻿@model sunshop.Models.ProductDetailViewModel
+@{
+    ViewBag.HideBanner = true;
+}
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-5">
+            <!-- Ảnh đại diện -->
+            <img src="@Url.Content(Model.Product.Image)" alt="@Model.Product.Name" class="img-fluid mb-3" />
+
+            <!-- Ảnh chi tiết -->
+            @if (Model.DetailImages != null && Model.DetailImages.Any())
+            {
+                <div class="d-flex flex-wrap gap-2">
+                    @foreach (var img in Model.DetailImages)
+                    {
+                        <img src="@Url.Content(img)" alt="Ảnh chi tiết" class="img-thumbnail" style="max-width: 100px; max-height: 100px;" />
+                    }
+                </div>
+            }
+        </div>
+        <div class="col-md-7">
+            <h2>@Model.Product.Name</h2>
+            <p><strong>Giá:</strong> @Model.Product.Price.ToString("c0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN"))</p>
+            <p><strong>Số lượng còn:</strong> @Model.Product.Quantity</p>
+            <p><strong>Danh mục:</strong> @Model.Product.Category?.Name</p>
+            <p><strong>Mô tả:</strong> @Model.Product.Description</p>
+
+            <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                <input type="hidden" name="ProductId" value="@Model.Product.ProductId" />
+
+                <!-- Chọn màu -->
+                <div class="mb-3">
+                    <label class="form-label"><strong>Chọn màu:</strong></label>
+                    <div class="d-flex flex-wrap gap-2">
+                        @foreach (var color in Model.AvailableColors)
+                        {
+                            <label class="btn btn-outline-dark">
+                                <input type="radio" name="Color" value="@color" class="btn-check" autocomplete="off" required />
+                                @color
+                            </label>
+                        }
+                    </div>
+                </div>
+
+                <!-- Chọn size -->
+                <div class="mb-3">
+                    <label class="form-label"><strong>Chọn kích thước:</strong></label>
+                    <div class="d-flex flex-wrap gap-2">
+                        @foreach (var size in Model.AvailableSizes)
+                        {
+                            <label class="btn btn-outline-primary">
+                                <input type="radio" name="Size" value="@size" class="btn-check" autocomplete="off" required />
+                                @size
+                            </label>
+                        }
+                    </div>
+                </div>
+
+                <!-- Số lượng -->
+                <div class="mb-3">
+                    <label class="form-label"><strong>Số lượng:</strong></label>
+                    <div class="input-group" style="width: 150px;">
+                        <button type="button" class="btn btn-outline-secondary" onclick="changeQuantity(-1)">-</button>
+                        <input type="number" id="quantityInput" name="Quantity" value="1" min="1" max="@Model.Product.Quantity" class="form-control text-center" readonly />
+                        <button type="button" class="btn btn-outline-secondary" onclick="changeQuantity(1)">+</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success">Thêm vào giỏ hàng</button>
+                <a href="@Url.Action("Index", "Trangchu")" class="btn btn-secondary ms-2">Quay lại</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    const unitPrice = @Model.Product.Price;
+
+    function formatVNCurrency(number) {
+        return new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(number);
+    }
+
+    function changeQuantity(change) {
+        const input = document.getElementById("quantityInput");
+        let currentValue = parseInt(input.value);
+        const min = parseInt(input.min);
+        const max = parseInt(input.max);
+
+        let newValue = currentValue + change;
+        if (newValue >= min && newValue <= max) {
+            input.value = newValue;
+        }
+    }
+</script>

@@ -1,0 +1,165 @@
+﻿@model CheckoutViewModel
+@{
+    ViewBag.HideBanner = true;
+
+}
+@if (ViewBag.Errors != null)
+{
+    <div class="alert alert-danger">
+        <ul>
+            @foreach (var err in ViewBag.Errors)
+            {
+                <li>@err</li>
+            }
+        </ul>
+    </div>
+}
+
+<form asp-action="PlaceOrder" method="post">
+    <div class="row">
+        <!-- Thông tin thanh toán -->
+        <div class="col-md-6">
+            <h4>Thông tin thanh toán</h4>
+
+            <div class="mb-3">
+                <label for="FullName" class="form-label">Họ và tên</label>
+                <input type="text" class="form-control" id="FullName" name="FullName" value="@Model.FullName" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="Email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="Email" name="Email" value="@Model.Email" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="Phone" class="form-label">Số điện thoại</label>
+                <input type="tel" class="form-control" id="Phone" name="Phone" value="@Model.Phone" />
+            </div>
+
+            <div class="mb-3">
+                <label for="Address" class="form-label">Địa chỉ</label>
+                <textarea class="form-control" id="Address" name="Address">@Model.Address</textarea>
+            </div>
+            <div class="mb-3">
+                <label for="ShippingAddress" class="form-label">Địa chỉ giao hàng</label>
+                <textarea class="form-control" id="ShippingAddress" name="ShippingAddress">@Model.ShippingAddress</textarea>
+            </div>
+
+            <!-- Nút chỉ cần 1 lần bấm để lấy vị trí -->
+            <button type="button" class="btn btn-primary mt-2" onclick="getCurrentLocation()">Lấy vị trí hiện tại</button>
+
+
+
+            <div class="mb-3">
+                <label for="DiscountCode" class="form-label">Mã giảm giá</label>
+                <input type="text" class="form-control" id="DiscountCode" name="DiscountCode" value="@Model.DiscountCode" />
+            </div>
+
+            <div class="mb-3">
+                <label for="PaymentMethod" class="form-label">Phương thức thanh toán</label>
+                <select class="form-select" id="PaymentMethod" name="PaymentMethod" required>
+                    <option value="">-- Chọn phương thức thanh toán --</option>
+                    <option value="Cash">Thanh toán khi nhận hàng (COD)</option>
+                    <option value="CreditCard">Thẻ tín dụng / Thẻ ghi nợ</option>
+                    <option value="BankTransfer">Chuyển khoản ngân hàng</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="ShippingMethod" class="form-label">Phương thức vận chuyển</label>
+                <select class="form-select" id="ShippingMethod" name="ShippingMethod" required>
+                    <option value="">-- Chọn phương thức vận chuyển --</option>
+                    <option value="Standard">Giao hàng nhanh</option>
+                    <option value="Express">Hỏa tốc</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Thông tin giỏ hàng -->
+        <div class="col-md-6">
+            <h4>Thông tin sản phẩm</h4>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.CartItems)
+                    {
+                        <tr>
+                            <td>@item.Product?.Name</td>
+                            <td>@item.Product?.Price.ToString("N0") VNĐ</td>
+                            <td>@item.Quantity</td>
+                            <td>@(item.Quantity * (item.Product?.Price ?? 0)).ToString("N0") VNĐ</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            <div class="d-flex justify-content-end">
+                <button type="submit" class="btn btn-success">Đặt hàng</button>
+            </div>
+        </div>
+    </div>
+</form>
+<script>
+    function getCurrentLocation() {
+        // Thay đổi ở đây: Không sử dụng navigator.geolocation nữa
+        // Thay vào đó, bạn sẽ sử dụng một tọa độ cố định để thử nghiệm.
+
+        // Tọa độ của Tòa nhà Landmark 81 ở TP.HCM
+        var lat = 10.795123;
+        var lng = 106.721493;
+
+        // Gọi hàm xử lý thành công trực tiếp với tọa độ cố định
+        // Bỏ qua bước kiểm tra quyền và lấy vị trí thực tế
+        successCallback_Test(lat, lng);
+    }
+
+    // Tạo một hàm mới để xử lý callback, nhận lat và lng làm tham số
+    function successCallback_Test(lat, lng) {
+        // Gọi Google Geocoding API để đổi lat/lng thành địa chỉ
+        var apiKey = "AIzaSyBCHYpsRMcpmtCWpQx9aHy2bbwIAeIGzXc"; // Thay bằng API Key Google Maps của bạn
+        var url = `https://maps.googleapis.com/maps/api/geocode/json?latlng=${lat},${lng}&key=${apiKey}`;
+
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+                if (data.status === "OK" && data.results.length > 0) {
+                    var address = data.results[0].formatted_address;
+                    // Điền vào cả 2 ô Address và ShippingAddress
+                    document.getElementById("Address").value = address;
+                    document.getElementById("ShippingAddress").value = address;
+                    alert("Đã tìm thấy địa chỉ: " + address);
+                } else {
+                    alert("Không tìm thấy địa chỉ cho vị trí này.");
+                }
+            })
+            .catch(error => {
+                console.error("Lỗi khi gọi API:", error);
+                alert("Có lỗi xảy ra khi lấy địa chỉ.");
+            });
+    }
+
+    // Giữ nguyên hàm errorCallback()
+    function errorCallback(error) {
+        switch (error.code) {
+            case error.PERMISSION_DENIED:
+                alert("Bạn đã từ chối cấp quyền vị trí.");
+                break;
+            case error.POSITION_UNAVAILABLE:
+                alert("Không thể xác định vị trí.");
+                break;
+            case error.TIMEOUT:
+                alert("Quá thời gian lấy vị trí.");
+                break;
+            default:
+                alert("Lỗi không xác định.");
+                break;
+        }
+    }
+</script>

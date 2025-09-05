@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "GioiThieu";
+    ViewBag.HideBanner = true;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    <style>
+        body {
+            background-color: #f5f5f5; /* Màu nền trắng xám */
+            color: black; /* Màu chữ đen */
+            font-family: Arial, sans-serif;
+        }
+
+        .header-text {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .content {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .roadmap {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 300px; /* Đặt chiều cao tối thiểu để căn giữa */
+        }
+
+            .roadmap img {
+                max-width: 100%;
+                height: auto;
+            }
+    </style>
+}
+<div class="position-relative text-dark text-center mb-4">
+    <img src="~/images/common-banner.jpg" class="img-fluid w-100" alt="Banner" />
+    <div class="position-absolute top-50 start-50 translate-middle text-dark fw-bold fs-1">
+        Giới thiệu
+    </div>
+</div>
+
+
+<div class="container">
+    
+    <p class="header-text" style="font-style: italic; font-weight: bold">Sun Shop - Thiên đường thời trang cho phái đẹp  ❤️</p>
+    <p class="header-text" style="font-style: italic; font-weight: bold">Thế giới của những điều dễ thương ❤️</p>
+    <p class="header-text">
+        Xin chào các tín đồ thời trang, Sunshop chính là điểm đến lý tưởng dành cho các cô gái yêu phong cách!<br />
+
+        Ở Sunshop, các bạn sẽ được đắm chìm vào thế giới thời trang nữ với vô vàn sản phẩm luôn được cập nhật theo xu hướng "hot" nhất, từ những bộ cánh dạo phố thoải mái, trang phục công sở thanh lịch, đến váy đầm dự tiệc lộng lẫy và phụ kiện thời trang độc đáo.
+
+        Hơn thế nữa, Sunshop không chỉ là nơi mua sắm, mà còn là nguồn cảm hứng bất tận để bạn thể hiện cá tính riêng. Không gian cửa hàng được thiết kế xinh xắn, mang đậm hơi thở hiện đại và nữ tính, chắc chắn sẽ khiến các tín đồ "sống ảo" không thể bỏ qua. Còn gì tuyệt vời hơn việc vừa rinh về những item ưng ý, vừa có ngay những góc "check-in" long lanh, lóng lánh để khoe phong cách phải không nào?
+    </p>
+
+    <!-- Roadmap Image Section -->
+    <div class="roadmap" style="width:908px;display: block; margin: auto;">
+        <img src="https://pos.nvncdn.com/cba2a3-7534/art/artCT/20231025_7NJ5ZSlU.jpg" alt="Moji Roadmap">
+    </div>
+    <p class="header-text">
+        Bên cạnh đó, chúng mình cũng có những hoạt động tập thể hấp dẫn để gắn kết các thành viên như Summer trip, Year End Party, trung thu, sinh nhật nhân viên ...
+    </p>
+    <div class="roadmap" style="width:908px;display: block; margin: auto;">
+        <img src="https://pos.nvncdn.com/cba2a3-7534/art/artCT/20191001_fO5J2w7IMyK83ubekxhN9kY8.jpg" alt="Moji Roadmap">
+    </div>
+    <div class="roadmap" style="width:908px;display: block; margin: auto;">
+        <img src="https://pos.nvncdn.com/cba2a3-7534/art/artCT/20191001_kU8G984CbcqG8r2MdYWUcLOV.jpg" alt="Moji Roadmap">
+    </div>
+    <p class="header-text">
+        Cùng sự nỗ lực không ngừng nghỉ, Sun Shop  - Cửa hàng thời trang đã mang lại cho quý khách hàng rất nhiều phong cách thời trang mới mẻ cùng nhiều uu đãi hấp dẫn.
+    </p>
+</div>
+

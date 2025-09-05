@@ -1,0 +1,119 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+@{
+    var userId = HttpContextAccessor.HttpContext.Session.GetInt32("UserId");
+    var fullName = HttpContextAccessor.HttpContext.Session.GetString("FullName");
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+            flex-direction: column;
+        }
+
+        .admin-wrapper {
+            display: flex;
+            flex: 1;
+        }
+
+        .sidebar {
+            width: 220px;
+            background-color: #343a40;
+            color: white;
+            padding-top: 20px;
+            min-height: 100vh;
+        }
+
+            .sidebar a {
+                color: white;
+                text-decoration: none;
+                padding: 10px 20px;
+                display: block;
+            }
+
+                .sidebar a:hover {
+                    background-color: #495057;
+                    color: white;
+                }
+
+        .submenu a {
+            padding-left: 40px;
+            padding-right: 20px;
+            font-size: 0.9rem;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Topbar -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark px-4">
+        <a class="navbar-brand" href="#">Hệ thống quản lý bán hàng Sun Shop </a>
+        <div class="ms-auto">
+            @if (userId != null)
+            {
+                <span class="text-white me-3">Xin chào, @fullName</span>
+                <a class="btn btn-sm btn-outline-light" href="/Account/Logout">
+                    <i class="fas fa-sign-out-alt"></i> Đăng xuất
+                </a>
+            }
+        </div>
+    </nav>
+
+    <!-- Sidebar + Content -->
+    <div class="admin-wrapper">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h5 class="px-3">Quản trị</h5>
+
+            <a href="/AdminDashboard/Index"><i class="fas fa-home me-2"></i> Trang chủ</a>
+            <a href="/Categories/Index"><i class="fas fa-database"></i> Quản lý danh mục </a>
+            <a class="d-flex justify-content-between align-items-center"
+               data-bs-toggle="collapse" href="#productSubmenu" role="button" aria-expanded="false" aria-controls="productSubmenu">
+                <span><i class="fas fa-pills me-2"></i> Quản lý sản phẩm</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="collapse submenu" id="productSubmenu">
+                <a href="/Product/Index">Danh sách sản phẩm</a>
+                <a href="/Product/Create">Thêm sản phẩm</a>
+                <a href="/Product/Edit">Sửa sản phẩm</a>
+                <a href="/Product/Delete">Xóa sản phẩm</a>
+            </div>
+
+            <a href="/Admin/ListOrders"><i class="fas fa-shopping-cart me-2"></i> Quản lý đơn hàng</a>
+            <a href="/User/Index"><i class="fas fa-users me-2"></i> Quản lý người dùng</a>
+            <a href="/User/Index"><i class="fas fa-chart-line"></i> Quản lý thống kê </a>
+            <a href="/Discount/Index"><i class="fas fa-tag "></i> Quản lý mã giảm giá   </a>
+            <a href="/User/Index"><i class="fas fa-address-card "></i> Thông tin tài khoản  </a>
+           
+            
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <h4>@ViewData["Title"]</h4>
+            <hr />
+            @RenderBody()
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-2 mt-auto">
+        &copy; @DateTime.Now.Year - Quản trị Sun Shop 
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

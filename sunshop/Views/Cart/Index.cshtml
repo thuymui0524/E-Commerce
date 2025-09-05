@@ -1,0 +1,110 @@
+﻿@model List<sunshop.Models.CartItemViewModel>
+
+@{   
+    ViewBag.HideSlider = true;  
+    ViewBag.HideShipping = true;
+    ViewBag.HideBrand= true;
+    ViewBag.HideProduct= true;
+    ViewData["Title"] = "Giỏ hàng";
+}
+
+@if (Model == null || Model.Count == 0)
+{
+    <p>Giỏ hàng đang trống.</p>
+}
+else
+{
+    <form asp-action="UpdateCart" method="post" id="cartForm">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Ảnh sản phẩm</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Đơn giá</th>
+                    <th>Số lượng</th>
+                    <th>Thành tiền</th>
+                    <th></th> <!-- Cột nút xóa -->
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>
+                            <img src="@item.ProductImage" alt="@item.ProductName" style="width: 80px;" />
+                        </td>
+                        <td>
+                            @item.ProductName <br />
+                            <small>Kích thước: @item.Size</small><br />
+                            <small>Màu sắc: @item.Color</small>
+                        </td>
+                        <td>@item.ProductPrice.ToString("N0") đ</td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-secondary qty-decrease" data-itemid="@item.CartItemId">-</button>
+                            <input type="number" name="Quantities[@item.CartItemId]" value="@item.Quantity" min="1" style="width: 50px; text-align:center;" />
+                            <button type="button" class="btn btn-sm btn-secondary qty-increase" data-itemid="@item.CartItemId">+</button>
+                        </td>
+                        <td class="item-total">@((item.Quantity * item.ProductPrice).ToString("N0")) đ</td>
+                        <td>
+                            <!-- Form xóa riêng, không nằm trong form cập nhật -->
+                            <form asp-action="RemoveItem" method="post" style="display:inline;" onsubmit="return confirm('Bạn có chắc muốn xóa sản phẩm này khỏi giỏ hàng?');">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="cartItemId" value="@item.CartItemId" />
+                                <button type="submit" class="btn btn-danger btn-sm" type="submit" title="Xóa" style="padding: 5px 8px;">
+                                    <i class="fa fa-trash"></i>
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="d-flex flex-column align-items-end mt-3">
+            <h4>Tổng tiền: <span id="cart-total"></span> đ</h4>
+            
+            <a href="@Url.Action("Checkout", "Order")" class="btn btn-success">Đặt hàng </a>
+        </div>
+    </form>
+}
+
+@section Scripts {
+    <script>
+        function updateCartTotal() {
+            let total = 0;
+            document.querySelectorAll('tbody tr').forEach(row => {
+                let qty = parseInt(row.querySelector('input[type=number]').value);
+                let priceText = row.querySelector('td:nth-child(3)').innerText.replace(/\D/g, '');
+                let price = parseFloat(priceText);
+                let itemTotalCell = row.querySelector('.item-total');
+                let itemTotal = qty * price;
+                itemTotalCell.innerText = itemTotal.toLocaleString('vi-VN') + ' đ';
+                total += itemTotal;
+            });
+            document.getElementById('cart-total').innerText = total.toLocaleString('vi-VN');
+        }
+
+        document.querySelectorAll('.qty-increase').forEach(btn => {
+            btn.addEventListener('click', function () {
+                let row = btn.closest('tr');
+                let input = row.querySelector('input[type=number]');
+                input.value = parseInt(input.value) + 1;
+                updateCartTotal();
+            });
+        });
+
+        document.querySelectorAll('.qty-decrease').forEach(btn => {
+            btn.addEventListener('click', function () {
+                let row = btn.closest('tr');
+                let input = row.querySelector('input[type=number]');
+                if (parseInt(input.value) > 1) {
+                    input.value = parseInt(input.value) - 1;
+                    updateCartTotal();
+                }
+            });
+        });
+
+        // Cập nhật tổng tiền lúc load trang
+        updateCartTotal();
+    </script>
+}

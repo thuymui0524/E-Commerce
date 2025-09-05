@@ -1,0 +1,107 @@
+﻿@model IEnumerable<sunshop.Models.Discount>
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Danh sách mã giảm giá";
+}
+
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">+ Thêm mã giảm giá</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Mã</th>
+            <th>Phần trăm (%)</th>
+            <th>Số tiền (VNĐ)</th>
+            <th>Ngày hết hạn</th>
+            <th>Số lượt dùng</th>
+            <th>Tối đa</th>
+            <th>Trạng thái</th>
+            <th>Hành động </th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr id="row-@item.DiscountId">
+                <td class="code">@item.Code</td>
+                <td class="percent">@item.DiscountPercent</td>
+                <td class="amount">@item.DiscountAmount</td>
+                <td class="expiry">@item.ExpirationDate?.ToString("yyyy-MM-dd")</td>
+                <td>@item.TimesUsed</td>
+                <td>@item.MaxUses</td>
+                <td class="status">@((item.IsActive) ? "Hiệu lực" : "Vô hiệu")</td>
+                <td>
+                    <button class="btn btn-sm btn-warning inline-edit" data-id="@item.DiscountId">Sửa</button>
+                    <form asp-action="Delete" asp-route-id="@item.DiscountId" method="post" style="display:inline">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Bạn chắc chắn muốn xóa?');">Xóa</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+        $(document).on('click', '.inline-edit', function () {
+            var id = $(this).data('id');
+            var row = $('#row-' + id);
+
+            var code = row.find('.code').text().trim();
+            var percent = row.find('.percent').text().trim();
+            var amount = row.find('.amount').text().trim();
+            var expiry = row.find('.expiry').text().trim();
+            var status = row.find('.status').text().trim();
+
+            // Thay thế nội dung thành input để người dùng sửa
+            row.find('.code').html('<input type="text" name="Code" class="form-control" value="' + code + '"/>');
+            row.find('.percent').html('<input type="number" name="DiscountPercent" class="form-control" value="' + percent + '"/>');
+            row.find('.amount').html('<input type="number" name="DiscountAmount" class="form-control" value="' + amount + '"/>');
+            row.find('.expiry').html('<input type="date" name="ExpirationDate" class="form-control" value="' + expiry + '"/>');
+            row.find('.status').html(`
+                <select name="IsActive" class="form-control">
+                    <option value="true" ${status === "Hiệu lực" ? 'selected' : ''}>Hiệu lực</option>
+                    <option value="false" ${status === "Vô hiệu" ? 'selected' : ''}>Vô hiệu</option>
+                </select>
+            `);
+
+            // Thay nút "Sửa" thành "Lưu"
+            $(this).replaceWith(`<button class="btn btn-sm btn-success save-edit" data-id="${id}">Lưu</button>`);
+        });
+
+        // Gửi dữ liệu sau khi người dùng nhấn Lưu
+        $(document).on('click', '.save-edit', function () {
+            var id = $(this).data('id');
+            var row = $('#row-' + id);
+
+            var data = {
+                DiscountId: id,
+                Code: row.find('input[name="Code"]').val(),
+                DiscountPercent: row.find('input[name="DiscountPercent"]').val(),
+                DiscountAmount: row.find('input[name="DiscountAmount"]').val(),
+                ExpirationDate: row.find('input[name="ExpirationDate"]').val(),
+                IsActive: row.find('select[name="IsActive"]').val()
+            };
+
+            $.ajax({
+                url: '/Discount/UpdateInline',
+                method: 'POST',
+                data: data,
+                success: function (res) {
+                    if (res.success) {
+                        alert('Cập nhật thành công!');
+                        location.reload(); // hoặc cập nhật dòng trực tiếp
+                    } else {
+                        alert('Lỗi: ' + res.message);
+                    }
+                }
+            });
+        });
+    </script>
+}

@@ -1,0 +1,37 @@
+﻿@model List<sunshop.Models.Product>
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Danh sách sản phẩm -->
+<section class="product-list my-5">
+    <div class="container">
+        
+        <div class="row">
+            @foreach (var product in Model)
+            {
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <!-- Chỉ giữ 1 hình ảnh và bọc nó trong thẻ <a> -->
+                        <a href="@Url.Action("Details", "Trangchu", new { id = product.ProductId })">
+                            <img src="@Url.Content(product.Image)" class="card-img-top" alt="@product.Name" style="height: 200px; object-fit: cover;" />
+                        </a>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">@product.Name</h5>
+                            <p class="card-text text-danger fw-bold">
+                                @product.Price.ToString("c0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN"))
+                            </p>
+                            <a href="@Url.Action("Details", "Trangchu", new { id = product.ProductId })" class="btn btn-outline-primary mt-auto">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+
+

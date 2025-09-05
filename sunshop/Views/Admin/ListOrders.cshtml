@@ -1,0 +1,90 @@
+﻿@model List<sunshop.Models.Order>
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Danh sách đơn hàng";
+}
+
+<h3>Danh sách đơn hàng</h3>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Mã đơn hàng</th>
+            <th>Ngày đặt</th>
+            <th>Trạng thái</th>
+            <th>Tổng tiền</th>
+            <th>Hành động </th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var order in Model)
+    {
+        <tr>
+            <td>@order.OrderId</td>
+            <td>@order.OrderDate.ToString("dd/MM/yyyy")</td>
+
+            <!-- Select trạng thái đơn hàng -->
+                <td>
+                    <form class="update-status-form" data-order-id="@order.OrderId">
+                        @{
+                            var statuses = new[] { "Chờ thanh toán", "Chờ lấy hàng", "Đang vận chuyển", "Đã giao hàng", "Hoàn thành" };
+                        }
+                        <select name="OrderStatus" class="form-select form-select-sm">
+                            @foreach (var status in statuses)
+                            {
+                                if (order.OrderStatus == status)
+                                {
+                                    <option value="@status" selected>@status</option>
+                                }
+                                else
+                                {
+                                    <option value="@status">@status</option>
+                                }
+                            }
+                        </select>
+                    </form>
+                </td>
+
+
+            <td>@order.TotalAmount.ToString("N0") VNĐ</td>
+            <td>
+                    <a asp-action="Orders" asp-controller="Admin" asp-route-id="@order.OrderId" class="btn btn-sm btn-primary">
+                    Chi tiết
+                </a>
+                <a asp-action="CancelOrder" asp-controller="Admin" asp-route-id="@order.OrderId" class="btn btn-sm btn-danger">
+                    Hủy
+                </a>
+            </td>
+        </tr>
+    }
+</tbody>
+
+</table>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('.update-status-form select[name="OrderStatus"]').on('change', function () {
+                var select = $(this);
+                var form = select.closest('.update-status-form');
+                var orderId = form.data('order-id');
+                var status = select.val();
+
+                $.ajax({
+                    url: '/Admin/UpdateOrderStatus',
+                    method: 'POST',
+                    data: {
+                        orderId: orderId,
+                        orderStatus: status
+                    },
+                    success: function (response) {
+                        alert('Đã cập nhật trạng thái đơn hàng!');
+                    },
+                    error: function () {
+                        alert('Cập nhật trạng thái thất bại!');
+                    }
+                });
+            });
+        });
+    </script>
+}

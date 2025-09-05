@@ -1,0 +1,493 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\sunshop.bundle.scp.css",
+      "PackagePath": "staticwebassets\\sunshop.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\css\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\css\\owl.carousel.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\css\\responsive.css",
+      "PackagePath": "staticwebassets\\css\\responsive.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\01895f1c-756c-430a-b777-2ad2ec7391fa.webp",
+      "PackagePath": "staticwebassets\\images\\01895f1c-756c-430a-b777-2ad2ec7391fa.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\033c55f8-0bd0-4601-a4f6-76501bbce363.webp",
+      "PackagePath": "staticwebassets\\images\\033c55f8-0bd0-4601-a4f6-76501bbce363.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\0662f8ae-e711-46f1-a859-9ed5d29a0ccf.webp",
+      "PackagePath": "staticwebassets\\images\\0662f8ae-e711-46f1-a859-9ed5d29a0ccf.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\15f7515f-7737-404d-8252-5aee6537f7d9.webp",
+      "PackagePath": "staticwebassets\\images\\15f7515f-7737-404d-8252-5aee6537f7d9.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\1e163e43-3e0f-4517-9c95-e3269909a899.webp",
+      "PackagePath": "staticwebassets\\images\\1e163e43-3e0f-4517-9c95-e3269909a899.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\1fc5547f-fe1d-4fdf-bf46-f519e6bb7f4b.webp",
+      "PackagePath": "staticwebassets\\images\\1fc5547f-fe1d-4fdf-bf46-f519e6bb7f4b.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\213ce02f-f114-412d-97dc-31a165d969de.webp",
+      "PackagePath": "staticwebassets\\images\\213ce02f-f114-412d-97dc-31a165d969de.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\237c1716-1265-4c51-b39c-4a36ddfd497b.webp",
+      "PackagePath": "staticwebassets\\images\\237c1716-1265-4c51-b39c-4a36ddfd497b.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\360f5189-077f-44d1-88c0-bcb7593560c3.webp",
+      "PackagePath": "staticwebassets\\images\\360f5189-077f-44d1-88c0-bcb7593560c3.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\3748b7b0-662c-431a-86ed-61854b6dc02f.webp",
+      "PackagePath": "staticwebassets\\images\\3748b7b0-662c-431a-86ed-61854b6dc02f.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\519509e0-da91-4525-8020-9ad77e35f8e6.webp",
+      "PackagePath": "staticwebassets\\images\\519509e0-da91-4525-8020-9ad77e35f8e6.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\544948bc-d099-4e03-9a26-0c99954681c0.webp",
+      "PackagePath": "staticwebassets\\images\\544948bc-d099-4e03-9a26-0c99954681c0.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\60b855da-3319-416a-a7d7-b6d12a161123.webp",
+      "PackagePath": "staticwebassets\\images\\60b855da-3319-416a-a7d7-b6d12a161123.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\6355509c-7139-4f71-af84-900ab1d42d99.webp",
+      "PackagePath": "staticwebassets\\images\\6355509c-7139-4f71-af84-900ab1d42d99.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\6ba5ae1c-f30b-4235-be09-e7502968d24f.webp",
+      "PackagePath": "staticwebassets\\images\\6ba5ae1c-f30b-4235-be09-e7502968d24f.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\6cb6d003-ad57-48f6-91d6-556cc48187d6.webp",
+      "PackagePath": "staticwebassets\\images\\6cb6d003-ad57-48f6-91d6-556cc48187d6.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\6e9e2d0a-0f23-44b4-893c-a302bc91fc42.webp",
+      "PackagePath": "staticwebassets\\images\\6e9e2d0a-0f23-44b4-893c-a302bc91fc42.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\7178ed23-43ef-46c9-a7af-2f7d71389055.webp",
+      "PackagePath": "staticwebassets\\images\\7178ed23-43ef-46c9-a7af-2f7d71389055.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\759df8c9-d570-482d-b927-d0103ef8ea1d.webp",
+      "PackagePath": "staticwebassets\\images\\759df8c9-d570-482d-b927-d0103ef8ea1d.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\891ca39a-1e5f-4291-ba9d-055ad0403c43.webp",
+      "PackagePath": "staticwebassets\\images\\891ca39a-1e5f-4291-ba9d-055ad0403c43.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\8d847869-3153-4445-aacf-58b28fe5c77d.webp",
+      "PackagePath": "staticwebassets\\images\\8d847869-3153-4445-aacf-58b28fe5c77d.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\8f860e2a-0520-4334-b0df-e1d7426bc750.webp",
+      "PackagePath": "staticwebassets\\images\\8f860e2a-0520-4334-b0df-e1d7426bc750.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\ao-so-mi-nu-3.webp",
+      "PackagePath": "staticwebassets\\images\\ao-so-mi-nu-3.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\ao-so-mi-nu-4.webp",
+      "PackagePath": "staticwebassets\\images\\ao-so-mi-nu-4.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\b25d9966-6738-4256-8ef4-5f1ce2090ec4.webp",
+      "PackagePath": "staticwebassets\\images\\b25d9966-6738-4256-8ef4-5f1ce2090ec4.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\b402d135-404b-4838-8083-2278fd0aec3a.webp",
+      "PackagePath": "staticwebassets\\images\\b402d135-404b-4838-8083-2278fd0aec3a.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\banner-thang5.webp",
+      "PackagePath": "staticwebassets\\images\\banner-thang5.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\banner5.jpg",
+      "PackagePath": "staticwebassets\\images\\banner5.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\banner6.jpg",
+      "PackagePath": "staticwebassets\\images\\banner6.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\banner7.jpg",
+      "PackagePath": "staticwebassets\\images\\banner7.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\bb667753-cdde-4c57-a658-5d48eb408f1a.webp",
+      "PackagePath": "staticwebassets\\images\\bb667753-cdde-4c57-a658-5d48eb408f1a.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\beb57773-9359-4850-87c5-0fdf39b41178.webp",
+      "PackagePath": "staticwebassets\\images\\beb57773-9359-4850-87c5-0fdf39b41178.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\c586be6d-34e5-4098-8fb6-b71b3d0579e2.webp",
+      "PackagePath": "staticwebassets\\images\\c586be6d-34e5-4098-8fb6-b71b3d0579e2.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\cat-post-1.jpg",
+      "PackagePath": "staticwebassets\\images\\cat-post-1.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\cat-post-2.jpg",
+      "PackagePath": "staticwebassets\\images\\cat-post-2.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\cat-post-3.jpg",
+      "PackagePath": "staticwebassets\\images\\cat-post-3.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\common-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\common-banner.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\crossword.png",
+      "PackagePath": "staticwebassets\\images\\crossword.png"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\da9888be-e69c-4245-a94c-a3ab1c79827a.webp",
+      "PackagePath": "staticwebassets\\images\\da9888be-e69c-4245-a94c-a3ab1c79827a.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\dc4d474b-7588-4176-a474-db553fa48816.webp",
+      "PackagePath": "staticwebassets\\images\\dc4d474b-7588-4176-a474-db553fa48816.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\e100e225-7900-4eba-bb8f-3465ba937df5.webp",
+      "PackagePath": "staticwebassets\\images\\e100e225-7900-4eba-bb8f-3465ba937df5.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\f2a725e7-f726-424a-a35a-d0ab1b541ee8.webp",
+      "PackagePath": "staticwebassets\\images\\f2a725e7-f726-424a-a35a-d0ab1b541ee8.webp"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\payment.png",
+      "PackagePath": "staticwebassets\\images\\payment.png"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\services_logo__1.jpg",
+      "PackagePath": "staticwebassets\\images\\services_logo__1.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\services_logo__2.jpg",
+      "PackagePath": "staticwebassets\\images\\services_logo__2.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\services_logo__3.jpg",
+      "PackagePath": "staticwebassets\\images\\services_logo__3.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\services_logo__4.jpg",
+      "PackagePath": "staticwebassets\\images\\services_logo__4.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\slide-1.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-1.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\slide-2.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-2.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\images\\slide-3.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-3.jpg"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\js\\jquery.easing.1.3.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.easing.1.3.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\js\\jquery.sticky.js",
+      "PackagePath": "staticwebassets\\js\\jquery.sticky.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\js\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\js\\owl.carousel.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Asp_mvc\\sunshop\\sunshop\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.sunshop.props",
+      "PackagePath": "build\\sunshop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.sunshop.props",
+      "PackagePath": "buildMultiTargeting\\sunshop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.sunshop.props",
+      "PackagePath": "buildTransitive\\sunshop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.sunshop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
